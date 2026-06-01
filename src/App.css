@@ -2,7 +2,7 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#fff;--bg2:#f8f9fa;--bg3:#f1f3f5;--border:#dee2e6;--border2:#ced4da;--text:#212529;--text2:#495057;--text3:#6c757d;--blue:#228be6;--blue-bg:#e7f5ff;--green:#2f9e44;--green-bg:#ebfbee;--amber:#e67700;--amber-bg:#fff9db;--red:#e03131;--red-bg:#fff5f5;--radius:10px;--radius-sm:6px}
 body{font-family:'Sarabun',system-ui,sans-serif;background:var(--bg3);color:var(--text);font-size:14px;line-height:1.5}
-.container{max-width:900px;margin:0 auto;padding:1rem}
+.container{width:100%;max-width:100%;padding:1rem 1.5rem;box-sizing:border-box}
 .app-header{text-align:center;margin-bottom:1rem}
 .app-title{font-size:22px;font-weight:600}
 .app-subtitle{font-size:12px;color:var(--text3);margin-top:2px}
